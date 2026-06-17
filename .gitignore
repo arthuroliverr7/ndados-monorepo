@@ -1,0 +1,23 @@
+# Config pessoal do Claude Code (nao versionar)
+.claude/settings.local.json
+
+# Segredos — NUNCA versionar
+.env
+*.env
+credenciais*
+*secret*
+*.pem
+
+# Dados pesados e artefatos (manter o repo leve / token economy)
+*.csv
+*.parquet
+*.xlsx
+data/
+*.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# Modelos serializados
+*.pkl
+*.joblib
+*.h5

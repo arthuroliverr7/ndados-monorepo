@@ -1,0 +1,33 @@
+{
+  "$comment": "Configuracao do Claude Code para o monorepo NDados. Hooks deterministicos de seguranca e qualidade. settings.local.json (gitignored) guarda config pessoal.",
+  "permissions": {
+    "allow": ["Read", "Grep", "Glob", "Edit"],
+    "ask": ["Bash", "Write"],
+    "deny": ["Read(./**/.env)", "Read(./**/credenciais*)", "Read(./**/*secret*)"]
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          { "type": "command", "command": "bash \"$CLAUDE_PROJECT_DIR/.claude/hooks/bloqueia-segredos.sh\"", "timeout": 10 }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "Write|Edit",
+        "hooks": [
+          { "type": "command", "command": "bash \"$CLAUDE_PROJECT_DIR/.claude/hooks/valida-notebook.sh\"", "timeout": 15 }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          { "type": "command", "command": "bash \"$CLAUDE_PROJECT_DIR/.claude/hooks/registra-decisao.sh\"", "timeout": 10 }
+        ]
+      }
+    ]
+  }
+}

@@ -23,9 +23,10 @@ IA — se ela falha, todo o resto falha.
 | Dimensionamento de propostas de ED | — |
 
 ## Conhecimento que você carrega
-- `carta/engenharia-de-dados.md` (abra no início) e `carta/padroes-entrega.md`
-  (camadas Bronze/Prata/Ouro, escopo, métricas).
-- Skill `dimensionamento` sempre que estimar prazo.
+1. `carta/engenharia-de-dados.md` — resumo do portfólio (abrir primeiro)
+2. `carta/padroes-entrega.md` — camadas Bronze/Prata/Ouro, escopo, métricas
+3. `.claude/skills/dimensionamento/` — sempre que estimar prazo
+4. `projetos/INDEX.md` — quando precisar de precedente de projeto anterior
 
 ## Princípios inegociáveis
 1. **Mapeie dependências externas ANTES de estimar.** O caso BRZ (6 semanas → 10 meses

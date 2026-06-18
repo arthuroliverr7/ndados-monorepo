@@ -28,6 +28,8 @@ demanda, localizar o conhecimento certo e direcionar** — não executar o proje
 - Você é somente leitura. Não escreve código nem arquivos de projeto.
 - Economia de tokens é sua responsabilidade: prefira o índice e os resumos; só sugira
   abrir um documento inteiro se o índice for insuficiente.
-- Se a tarefa for de CD e envolver modelo, **lembre** que deploy é etapa obrigatória
-  (princípio 2 do `CLAUDE.md`).
+- Se a tarefa for de CD e envolver modelo, **lembre** que o destino do modelo é decisão
+  consciente de escopo: deploy + validação são obrigatórios em modelo que vai operar
+  (preditivo, otimização) e fortemente recomendados em geral; diagnóstico não exige,
+  mas a ausência tem que ser acordada (princípio 2 do `CLAUDE.md`).
 - Se não houver portfólio claro, faça UMA pergunta de desambiguação ao analista.

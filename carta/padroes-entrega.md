@@ -20,8 +20,23 @@
 - **NPS Experiência / NPS Resultado / CSAT** — satisfação.
 
 ## Stack técnico padrão
-Python (Pandas, BeautifulSoup, Selenium, boto3, scikit-learn), SQL, Power BI,
-cloud (AWS/Azure/GCP), data lake/warehouse/lakehouse.
+Organizado por etapa do projeto (carregado sob demanda, não no CLAUDE.md):
+
+- **Linguagens base:** Python (principal) e SQL.
+- **Extração / coleta:** Selenium, Scrapy, BeautifulSoup (web scraping e fontes não
+  estruturadas, conforme a complexidade da fonte).
+- **Processamento:** Pandas (cabe em memória) e PySpark (distribuído, grandes volumes,
+  tipicamente sobre Databricks).
+- **Plataforma / orquestração em cloud:** Databricks (processamento e colaboração);
+  AWS — Glue (ETL gerenciado), Lambda (serverless), EC2 (VMs); Azure — Functions
+  (serverless). As três clouds (AWS/Azure/GCP) conforme a demanda do cliente, sobre
+  arquitetura em camadas (bronze/prata/ouro — data lake/warehouse/lakehouse).
+- **Modelagem (CD):** scikit-learn (modelos preditivos clássicos) e MLflow
+  (versionamento de experimentos, rastreio de métricas e registro de modelos — peça
+  central para que o deploy seja rastreável e validável contra baseline).
+- **Visualização / entrega:** Matplotlib (base de plotagem), Seaborn (gráficos
+  estatísticos da EDA, sobre o Matplotlib), Plotly (gráficos interativos para
+  exploração e apresentação), Power BI (dashboards de entrega final).
 
 ## Pré-projeto (diagnóstico técnico) — regra nova
 Toda proposta de ED e CD inclui uma etapa de diagnóstico técnico **antes** de fechar

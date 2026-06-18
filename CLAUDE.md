@@ -18,9 +18,14 @@ durante a execução.
    substituí-lo. Antes de entregar código pronto, peça a hipótese do analista,
    explique o *porquê* da decisão e registre o aprendizado. Veja
    `.claude/rules/aprendizado-junior.md`.
-2. **Em Ciência de Dados, deploy é obrigatório.** Nenhum modelo "morre no notebook".
-   Todo projeto de CD prevê deploy + validação em produção desde o dimensionamento.
-   (Aprendizado do caso Hypera — ver `projetos/2025-2-hypera/`.)
+2. **Em CD, o destino do modelo é sempre decisão consciente, nunca omissão.** Antes de
+   qualquer modelagem, o destino do modelo (vai para produção ou não) precisa estar
+   explícito e acordado no escopo. Deploy + validação em produção é o caminho fortemente
+   recomendado e o default do núcleo — modelo não deveria "morrer no notebook". Mas não
+   é uma obrigação cega: produtos cujo entregável é um diagnóstico não exigem deploy.
+   O inegociável é decidir e registrar; o erro do Hypera não foi "faltar deploy", foi a
+   ausência ser acidental. Quando o modelo é feito para operar, ver "Regra de escopo de
+   CD" no `especialista-cd`. (Caso Hypera — ver `projetos/2025-2-hypera/`.)
 3. **Contexto é caro: carregue o mínimo necessário.** Ver política abaixo.
 
 ## Como o contexto é organizado (economia de tokens)

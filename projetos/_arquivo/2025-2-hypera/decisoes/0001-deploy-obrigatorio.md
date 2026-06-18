@@ -1,7 +1,8 @@
 # ADR 0001 — Deploy passa a ser etapa obrigatória em CD
 
 - **Data:** retroativo (aprendizado pós-Hypera)
-- **Status:** aceito
+- **Status:** aceito — parcialmente superado pelo ADR 0002 (deploy passa a ser decisão
+  consciente de escopo, não obrigação universal). Mantido como registro do aprendizado original.
 - **Contexto:** O projeto Hypera entregou um modelo de 99,2% de precisão que nunca
   entrou em produção. Execução técnica impecável, impacto real nulo, zero fidelização.
 - **Decisão:** Todo projeto de CD inclui, no cronograma e na proposta, as etapas de

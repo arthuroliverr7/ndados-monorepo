@@ -13,7 +13,7 @@ case "$fpath" in
       proj_dir="$(dirname "$proj_dir")"
     done
     if [ -f "$proj_dir/RESUMO.md" ] && ! grep -qi 'deploy' "$proj_dir/RESUMO.md"; then
-      echo "LEMBRETE NDados: notebook de CD detectado, mas o RESUMO.md do projeto nao menciona deploy. Em CD, deploy + validacao em producao sao obrigatorios (aprendizado Hypera). Use a skill deploy-modelo." >&2
+      echo "LEMBRETE NDados: notebook de CD detectado, mas o RESUMO.md nao menciona deploy. Se este modelo e' para operar, deploy + validacao sao obrigatorios e fortemente recomendados (aprendizado Hypera). Se e' um diagnostico sem deploy, registre essa decisao no RESUMO para o lembrete parar. O destino do modelo tem que ser decisao consciente, nao omissao." >&2
     fi
     ;;
 esac

@@ -1,7 +1,5 @@
 # Engenharia de Dados (ED) — Resumo institucional
 
-**Decisão da carta:** Melhorar.
-
 ## O que é
 A raiz que alimenta CD e IA: consolida e trata dados. Presente em >90% dos projetos
 do núcleo (a menos que o cliente já forneça base limpa).

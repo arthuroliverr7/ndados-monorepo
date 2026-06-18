@@ -1,7 +1,5 @@
 # Ciência de Dados (CD) — Resumo institucional
 
-**Decisão da carta:** Reinventar.
-
 ## O que é
 Interpretação de dados para decisão: padrões, posicionamento, previsão, otimização.
 Portfólio mais consolidado tecnicamente e líder financeiro do núcleo.

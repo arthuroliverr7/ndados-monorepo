@@ -1,7 +1,5 @@
 # Inteligência Artificial (IA) — Resumo institucional
 
-**Decisão da carta:** Reinventar.
-
 ## O que é
 Fronteira mais avançada da carta (incorporada em 2025). Depende fortemente de ED e CD
 bem feitos (dados ruins = modelo ruim).
